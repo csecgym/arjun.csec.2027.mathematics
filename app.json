@@ -88,6 +88,81 @@
     "Nets on Monday, Wednesday and Friday: 10 expansions and 5 directed-number sums each time. Photograph the page and send it.",
     "Do the three your-turn questions again tomorrow, without looking at these answers."
    ]
+  },
+  {
+   "n": 4,
+   "week": 2,
+   "session": 1,
+   "date": "Tue 1 Dec 2026",
+   "title": "Solving Equations",
+   "summary": "Arjun solved 2x + 5 = 17 in his head and lost a mark for it. Tonight: the balance method, every line of working like a scorebook, and a check at the end that catches his own sign slip.",
+   "video_id": "vnBszcXcEMs",
+   "question_sheet": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-04-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-04-answers.pdf",
+   "corrections": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-04-corrections.pdf",
+   "lessons": [
+    {
+     "n": 19,
+     "title": "Linear Equations and Inequalities",
+     "video_id": "94bKhHAmcm0",
+     "why": "For word problems: Underline every number and what it measures."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 19: Linear Equations and Inequalities (the inequality twist is in it).",
+    "Nets on Wednesday and Friday: ten equations each time, every line, every check.",
+    "Wins list: tonight's win is the check that caught x = −3."
+   ]
+  },
+  {
+   "n": 5,
+   "week": 2,
+   "session": 2,
+   "date": "Thu 3 Dec 2026",
+   "title": "From Words to Equations",
+   "summary": "From words to equations: underline, name the unknown, write one equation, then check against the story. T10 runs, his father's brake pads, a practice net, his grandfather's age, and an exam question about his own family.",
+   "video_id": "VMdYGXQ8gyU",
+   "question_sheet": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-05-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-05-answers.pdf",
+   "corrections": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-05-corrections.pdf",
+   "lessons": [
+    {
+     "n": 20,
+     "title": "Changing the Subject and Identities",
+     "video_id": "3gPwBpdkwMA",
+     "why": "Sets up the next session, Coordinates and Straight Lines (Sun 6 Dec 2026)."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 20: Changing the Subject and Identities.",
+    "Friday nets: five word problems from Lesson 19, three moves and a story check for each.",
+    "Tell Aja about the age problem."
+   ]
+  },
+  {
+   "n": 6,
+   "week": 2,
+   "session": 3,
+   "date": "Sun 6 Dec 2026",
+   "title": "Coordinates and Straight Lines",
+   "summary": "Coordinates and straight lines: corridor then stairs, tables of values, and y = mx + c. A T10 run chase becomes a graph with a negative gradient, and an exam question nearly costs Arjun a mark at x = −1.",
+   "video_id": "z_TxOqq4qVU",
+   "question_sheet": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-06-question-sheet.pdf",
+   "answers": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-06-answers.pdf",
+   "corrections": "https://csecgym.github.io/arjun.csec.2027.mathematics/sheets/ep-06-corrections.pdf",
+   "lessons": [
+    {
+     "n": 21,
+     "title": "Linear Graphs",
+     "video_id": "qVE9czSgM_A",
+     "why": "For functions and graphs: x first: walk along the corridor, then up the stairs."
+    }
+   ],
+   "homework": [
+    "Watch Lesson 21: Linear Graphs.",
+    "Nets on Monday, Wednesday and Friday: one table, one graph and one gradient each time.",
+    "Photograph the graphs and send them."
+   ]
   }
  ]
 }
