@@ -9,6 +9,16 @@
   "series_playlist": "https://www.youtube.com/playlist?list=PLBsG3tuxOrZE",
   "course_playlist": "https://www.youtube.com/playlist?list=PLUVKbsZosp2Q"
  },
+ "shorts": [
+  {
+   "title": "Arjun's journey so far",
+   "video_id": "j756nxy0foo"
+  },
+  {
+   "title": "Meet Arjun",
+   "video_id": "QlcHRJG34sw"
+  }
+ ],
  "episodes": [
   {
    "n": 1,
